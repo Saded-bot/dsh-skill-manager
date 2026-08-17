@@ -1,0 +1,5 @@
+# dsh-skill-manager 组合补丁：向 web profile 插入本插件行
+- insert:
+    - id: skill-manager
+      name: dsh-skill-manager
+      config: {}
