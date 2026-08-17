@@ -1,7 +1,23 @@
 {
   "name": "dsh-skill-manager",
   "version": "0.1.0",
-  "description": "技能管理插件：在 DSH 设置界面可视化列出全部技能，一键启用/禁用（热拔插，无需重启）。",
+  "description": "DSH 技能管理插件：设置页可视化列出全部技能，一键启用/禁用（热拔插，无需重启）。",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "skill",
+    "plugin",
+    "hot-swap"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saded-bot/dsh-skill-manager.git"
+  },
+  "homepage": "https://github.com/Saded-bot/dsh-skill-manager#readme",
+  "bugs": {
+    "url": "https://github.com/Saded-bot/dsh-skill-manager/issues"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -10,7 +26,7 @@
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json"
   },
-  "files": ["lib", "cordis.patch.yml", "README.md"],
+  "files": ["lib", "cordis.patch.yml", "README.md", "README.en.md"],
   "scripts": { "verify": "node --check lib/index.js && node --check lib/client.js" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
